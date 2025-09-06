@@ -17,6 +17,10 @@
     src: url(/Fonts/Light.ttf);
 }
 
+*::selection{
+    background-color: #333;
+    color: var(--color-text);
+}
 
 .eyes {
   display: flex;
