@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme{
+    --color-background: #0F0F0F;
+    --color-text: #F1F1F1;
+    --color-primary: #A9C63E;
+    --color-secondary: #7D7D7D;
+}
+
+@font-face {
+    font-family: Bold;
+    src: url(/Fonts/Bold.ttf);
+}
+
+@font-face {
+    font-family: Light;
+    src: url(/Fonts/Light.ttf);
+}
+
+
+.eyes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px; /* Adjust spacing between eyes */
+}
+.lips{
+    width: 60px;
+    height: 30px;
+    border-bottom-left-radius: 30vw;
+    border-bottom-right-radius: 30vw;
+    background-color: var(--color-background);
+    margin-top: 10px;
+}
+
+.eye {
+  width: 50px;
+  height: 50px;
+  background: var(--color-background);
+  border-radius: 50%;
+  
+  /* The core animation properties */
+  animation-name: eye-blink-3d;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+/* The @keyframes rule to define the animation */
+@keyframes eye-blink-3d {
+  0%, 10%, 100% {
+    transform: scaleY(1); /* Eye is fully open */
+  }
+  2%, 8% {
+    transform: scaleY(0.1); /* Eye is almost closed (blinking) */
+  }
+}
+
+@media (width = 768px) {
+    .about{
+        height: 120vh;
+    }
+}
+@media (width = 1024px) {
+    .about{
+        height: 130vh;
+    }
+}
+@media (width = 1280px) {
+    .about{
+        height: 140vh;
+    }
+    .eye {
+        width: 60px;
+        height: 60px;
+    }
+    .lips{
+        width: 80px;
+        height: 40px;
+    }
+}
+@media (width >= 1536px) {
+    .about{
+        height: 130vh;
+    }
+    .eye {
+        width: 65px;
+        height: 65px;
+    }
+    .lips{
+        width: 80px;
+        height: 40px;
+        border-bottom-left-radius: 30vw;
+        border-bottom-right-radius: 30vw;
+    }
+}
